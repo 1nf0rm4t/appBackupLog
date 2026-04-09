@@ -1,0 +1,8 @@
+{
+  "name": "app_backup_log",
+  "version": "1.0.0",
+  "main": "app.js",
+  "dependencies": {
+    "sqlite3": "^5.1.6"
+  }
+}
